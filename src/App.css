@@ -1,0 +1,131 @@
+.app {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 16px;
+  }
+  
+  .container {
+    width: 100%;
+    max-width: 950px;
+    background: white;
+    padding: 28px;
+    border-radius: 16px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.06);
+  }
+  
+  h1 {
+    text-align: center;
+    margin: 0 0 5px;
+    font-size: 32px;
+  }
+  
+  .subtitle {
+    text-align: center;
+    color: #7b8493;
+    margin: 0 0 22px;
+  }
+  
+  .form {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+  }
+  
+  .field {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+  
+  label {
+    font-size: 14px;
+  }
+  
+  input {
+    width: 100%;
+    padding: 11px 13px;
+    border: 1px solid #e2e2e2;
+    border-radius: 9px;
+    font-size: 16px;
+  }
+  
+  .actions {
+    display: flex;
+    gap: 10px;
+    margin-top: 16px;
+  }
+  
+  button {
+    padding: 11px 17px;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    cursor: pointer;
+  }
+  
+  .add-button {
+    background: #2864e8;
+    color: white;
+  }
+  
+  .clear-button {
+    background: white;
+    border: 1px solid #e5e5e5;
+    color: #172033;
+  }
+  
+  .table-container {
+    margin-top: 16px;
+    border: 1px solid #e5e5e5;
+    border-radius: 10px;
+    overflow-x: auto;
+  }
+  
+  .empty-message {
+    text-align: center;
+    color: #7b8493;
+    padding: 18px;
+    margin: 0;
+  }
+  
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+  }
+  
+  th,
+  td {
+    padding: 14px;
+    border-bottom: 1px solid #eeeeee;
+  }
+  
+  th {
+    background: #f8f9fb;
+  }
+  
+  tr:last-child td {
+    border-bottom: none;
+  }
+  
+  .remove-button {
+    background: #fde4e4;
+    color: #8c2222;
+  }
+  
+  @media (max-width: 650px) {
+    .form {
+      grid-template-columns: 1fr;
+    }
+  
+    .container {
+      padding: 20px;
+    }
+  
+    h1 {
+      font-size: 26px;
+    }
+  }
